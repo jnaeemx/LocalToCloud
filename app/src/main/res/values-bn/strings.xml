@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Local to Cloud</string>
+
+    <string name="tab_folders">ফোল্ডার</string>
+    <string name="tab_activity">কার্যকলাপ</string>
+    <string name="tab_settings">সেটিংস</string>
+
+    <string name="add_folder">ফোল্ডার যোগ করুন</string>
+    <string name="sync_now">এখনই ব্যাকআপ</string>
+    <string name="no_folders_title">এখনো কোনো ফোল্ডার নেই</string>
+    <string name="no_folders_body">\"ফোল্ডার যোগ করুন\" চাপুন এবং ফোনের একটি ফোল্ডার বেছে নিন, যেমন Camera বা Documents। এর ফাইলগুলো স্বয়ংক্রিয়ভাবে আপনার Google Drive-এ ব্যাকআপ হবে।</string>
+
+    <string name="sign_in">Google Drive যুক্ত করুন</string>
+    <string name="signed_in_as">%1$s হিসেবে যুক্ত</string>
+    <string name="not_signed_in">Google Drive এখনো যুক্ত করা হয়নি।</string>
+    <string name="needs_sign_in_banner">Google Drive আবার অনুমতি চাইছে। আবার যুক্ত করতে এখানে চাপুন।</string>
+    <string name="sign_in_not_set_up">এই অ্যাপের জন্য Google সাইন-ইন এখনো চালু করা হয়নি। আগে Google Cloud লগইন কী যোগ করতে হবে।</string>
+    <string name="sign_in_failed">Google Drive-এ যুক্ত হওয়া যায়নি: %1$s</string>
+    <string name="switch_account">অন্য অ্যাকাউন্ট ব্যবহার করুন</string>
+    <string name="connect_first">আগে Google Drive যুক্ত করুন।</string>
+
+    <string name="folder_added">ফোল্ডার যোগ হয়েছে: %1$s</string>
+    <string name="folder_already_added">এই ফোল্ডারটি আগেই যোগ করা আছে।</string>
+    <string name="folder_removed">%1$s-এর ব্যাকআপ বন্ধ হয়েছে। Drive-এ থাকা ফাইলগুলো রাখা আছে।</string>
+    <string name="remove_folder_title">এই ফোল্ডারের ব্যাকআপ বন্ধ করবেন?</string>
+    <string name="remove_folder_body">\"%1$s\" আর ব্যাকআপ হবে না। আপনার Google Drive-এ থাকা ফাইলগুলো রাখা থাকবে।</string>
+    <string name="remove">ব্যাকআপ বন্ধ করুন</string>
+    <string name="cancel">বাতিল</string>
+
+    <string name="never_synced">এখনো ব্যাকআপ হয়নি</string>
+    <string name="last_synced">শেষ ব্যাকআপ %1$s</string>
+    <string name="files_in_drive">Drive-এ ফাইল: %1$d</string>
+    <string name="paused">বন্ধ রাখা আছে</string>
+
+    <string name="status_idle">সব হালনাগাদ</string>
+    <string name="status_waiting_wifi">Wi-Fi-এর অপেক্ষায়…</string>
+    <string name="status_waiting_network">ইন্টারনেটের অপেক্ষায়…</string>
+    <string name="status_starting">নতুন ফাইল খোঁজা হচ্ছে…</string>
+    <string name="status_running">%1$s ব্যাকআপ হচ্ছে: %3$d-এর মধ্যে %2$d</string>
+    <string name="status_done">শেষবার: %1$d আপলোড, %2$d ব্যর্থ</string>
+
+    <string name="activity_empty">এখনো কিছু নেই। আপলোড আর সমস্যাগুলো এখানে দেখা যাবে।</string>
+    <string name="log_uploaded">আপলোড হয়েছে: %1$s</string>
+    <string name="log_error">সমস্যা: %1$s</string>
+    <string name="log_done">শেষ হয়েছে: %1$d আপলোড, %2$d ব্যর্থ</string>
+    <string name="log_folder_access">এই ফোল্ডারটি আর খোলা যাচ্ছে না। ব্যাকআপ বন্ধ করে আবার যোগ করুন।</string>
+    <string name="log_drive_full">Google Drive ভরে গেছে বা ব্যস্ত। পরে আবার চেষ্টা করা হবে।</string>
+
+    <string name="settings_connection">সংযোগ</string>
+    <string name="settings_wifi_only">শুধু Wi-Fi</string>
+    <string name="settings_wifi_only_desc">কখনো মোবাইল ডেটা ব্যবহার করবে না, তাই আপনার ডেটা প্যাক নিরাপদ।</string>
+    <string name="settings_charging_only">শুধু চার্জে থাকলে</string>
+    <string name="settings_charging_only_desc">ফোন চার্জে লাগানো থাকলেই শুধু ব্যাকআপ হবে।</string>
+    <string name="settings_schedule">নতুন ফাইল খুঁজবে প্রতি</string>
+    <string name="interval_15m">১৫ মিনিট</string>
+    <string name="interval_1h">১ ঘণ্টা</string>
+    <string name="interval_6h">৬ ঘণ্টা</string>
+    <string name="interval_24h">২৪ ঘণ্টা</string>
+    <string name="settings_account">Google অ্যাকাউন্ট</string>
+    <string name="settings_about">অ্যাপ সম্পর্কে</string>
+    <string name="about_privacy">ফাইলগুলো সরাসরি আপনার ফোন থেকে আপনার নিজের Google Drive-এ যায়। আমাদের কোনো সার্ভারের মধ্য দিয়ে যায় না।</string>
+    <string name="about_no_delete">এই সংস্করণ Drive-এ শুধু ফাইল যোগ ও হালনাগাদ করে। কখনো কিছু মুছে ফেলে না।</string>
+    <string name="about_drive_folder">আপনার ফাইলগুলো Google Drive-এর \"Local to Cloud\" ফোল্ডারে আছে।</string>
+    <string name="version">সংস্করণ %1$s</string>
+
+    <string name="notif_channel_name">ব্যাকআপের অগ্রগতি</string>
+    <string name="notif_running_title">Google Drive-এ ব্যাকআপ হচ্ছে</string>
+    <string name="notif_signin_title">Google Drive-এর অনুমতি দরকার</string>
+    <string name="notif_signin_text">Local to Cloud খুলে \"Google Drive যুক্ত করুন\" চাপুন।</string>
+</resources>
