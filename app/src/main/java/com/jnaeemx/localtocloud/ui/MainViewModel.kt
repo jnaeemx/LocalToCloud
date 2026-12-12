@@ -56,7 +56,7 @@ data class UiState(
     val status: SyncStatus = SyncStatus(),
 )
 
-data class UiMessage(@StringRes val id: Int, val arg: String? = null)
+data class UiMessage(@param:StringRes val id: Int, val arg: String? = null)
 
 class MainViewModel(app: Application) : AndroidViewModel(app) {
 
@@ -78,16 +78,18 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
     private var periodicInfo: WorkInfo? = null
     private val nowObserver = Observer<List<WorkInfo>> { nowInfo = it.lastOrNull(); onWorkChanged() }
     private val periodicObserver = Observer<List<WorkInfo>> { periodicInfo = it.lastOrNull(); onWorkChanged() }
+    private val nowLive = workManager.getWorkInfosForUniqueWorkLiveData(SyncScheduler.NOW)
+    private val periodicLive = workManager.getWorkInfosForUniqueWorkLiveData(SyncScheduler.PERIODIC)
 
     init {
-        workManager.getWorkInfosForUniqueWorkLiveData(SyncScheduler.NOW).observeForever(nowObserver)
-        workManager.getWorkInfosForUniqueWorkLiveData(SyncScheduler.PERIODIC).observeForever(periodicObserver)
+        nowLive.observeForever(nowObserver)
+        periodicLive.observeForever(periodicObserver)
         refresh()
     }
 
     override fun onCleared() {
-        workManager.getWorkInfosForUniqueWorkLiveData(SyncScheduler.NOW).removeObserver(nowObserver)
-        workManager.getWorkInfosForUniqueWorkLiveData(SyncScheduler.PERIODIC).removeObserver(periodicObserver)
+        nowLive.removeObserver(nowObserver)
+        periodicLive.removeObserver(periodicObserver)
     }
 
     fun refresh() {
